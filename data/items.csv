@@ -1,0 +1,11 @@
+item_id,title,description,category
+1,Introduction to Python,Learn Python programming basics,Programming
+2,Advanced Python,Deep dive into Python internals and performance,Programming
+3,Data Science Basics,Introduction to data science concepts,Data
+4,Machine Learning 101,Basics of machine learning and models,Data
+5,Deep Learning Intro,Neural networks and deep learning concepts,AI
+6,Frontend Development,HTML CSS and JS basics,Web
+7,React for Beginners,Build interactive UIs with React,Web
+8,DevOps Fundamentals,CI/CD, Docker, and monitoring,DevOps
+9,Database Design,Relational databases and normalization,Database
+10,Cloud Computing Basics,Intro to cloud platforms,Cloud
